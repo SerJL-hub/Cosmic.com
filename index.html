@@ -628,6 +628,30 @@
             transform: translateY(0) scale(0.98);
         }
 
+        .btn-reel {
+            border: 1px solid rgba(240, 171, 252, 0.34);
+            background:
+                linear-gradient(110deg, rgba(240, 171, 252, 0.16), rgba(147, 51, 234, 0.1)),
+                rgba(7, 7, 20, 0.5);
+            color: #fbeaff;
+            box-shadow: 0 10px 30px rgba(147, 51, 234, 0.12), inset 0 1px 0 rgba(255, 255, 255, 0.08);
+            backdrop-filter: blur(14px);
+            -webkit-backdrop-filter: blur(14px);
+        }
+
+        .btn-reel:hover {
+            border-color: rgba(249, 168, 212, 0.55);
+            background:
+                linear-gradient(110deg, rgba(240, 171, 252, 0.24), rgba(147, 51, 234, 0.14)),
+                rgba(7, 7, 20, 0.5);
+            transform: translateY(-2px);
+            box-shadow: 0 16px 38px rgba(147, 51, 234, 0.2), inset 0 1px 0 rgba(255, 255, 255, 0.1);
+        }
+
+        .btn-reel:active {
+            transform: translateY(0) scale(0.98);
+        }
+
         .signature {
             margin: 21px 0 0;
             font-family: var(--mono);
@@ -1656,6 +1680,140 @@
             font-size: 9px;
         }
 
+        .letter-bouquet {
+            margin-top: 22px;
+        }
+
+        .letter-bouquet[hidden] {
+            display: none !important;
+        }
+
+        .letter-bouquet-link {
+            display: flex;
+            align-items: center;
+            gap: 11px;
+            width: 100%;
+            padding: 10px 13px;
+            border-radius: 12px;
+            border: 1px solid rgba(168, 85, 247, 0.22);
+            background: linear-gradient(135deg, rgba(240, 171, 252, 0.18), rgba(196, 181, 253, 0.08));
+            color: #542b66;
+            text-align: left;
+            transition: transform 0.3s ease, border-color 0.3s ease, background 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .letter-bouquet-link:hover {
+            transform: translateY(-2px);
+            border-color: rgba(168, 85, 247, 0.4);
+            background: linear-gradient(135deg, rgba(240, 171, 252, 0.28), rgba(196, 181, 253, 0.14));
+            box-shadow: 0 10px 24px rgba(91, 42, 107, 0.12);
+        }
+
+        .letter-bouquet-link:focus-visible {
+            outline: 2px solid rgba(168, 85, 247, 0.65);
+            outline-offset: 3px;
+        }
+
+        .letter-bouquet-icon {
+            display: grid;
+            place-items: center;
+            flex: none;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            border: 1px solid rgba(168, 85, 247, 0.18);
+            background: rgba(255, 255, 255, 0.62);
+            color: #a855f7;
+            font-size: 13px;
+        }
+
+        .letter-bouquet-text {
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+            min-width: 0;
+        }
+
+        .letter-bouquet-kicker {
+            font-family: var(--mono);
+            font-size: 6.5px;
+            letter-spacing: 0.14em;
+            line-height: 1.4;
+            text-transform: uppercase;
+            color: #9a6aa8;
+        }
+
+        .letter-bouquet-label {
+            font-family: var(--serif);
+            font-size: 16px;
+            font-style: italic;
+            line-height: 1.15;
+            color: #542b66;
+        }
+
+        .letter-bouquet-arrow {
+            flex: none;
+            margin-left: auto;
+            font-family: var(--mono);
+            font-size: 11px;
+            color: #9a6aa8;
+        }
+
+        .letter-copy .letter-all-section {
+            margin-top: 26px;
+            padding-top: 20px;
+            border-top: 1px solid rgba(91, 42, 107, 0.14);
+        }
+
+        .letter-copy .letter-all-section:first-child {
+            margin-top: 0;
+            padding-top: 0;
+            border-top: 0;
+        }
+
+        .letter-copy p.letter-all-month {
+            margin: 0 0 10px;
+            font-family: var(--mono);
+            font-size: 7.5px;
+            font-weight: 400;
+            letter-spacing: 0.16em;
+            line-height: 1.5;
+            text-transform: uppercase;
+            color: #8a5f9e;
+        }
+
+        .letter-bouquet-inline {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            margin-top: 8px;
+            padding: 0 0 2px;
+            border: 0;
+            border-bottom: 1px solid rgba(168, 85, 247, 0.25);
+            background: none;
+            font-family: var(--mono);
+            font-size: 7px;
+            letter-spacing: 0.12em;
+            line-height: 1.5;
+            text-transform: uppercase;
+            color: #8a4b9e;
+            transition: color 0.25s ease, border-color 0.25s ease;
+        }
+
+        .letter-bouquet-inline:hover {
+            color: #5b2a6b;
+            border-color: #a855f7;
+        }
+
+        .letter-bouquet-inline:focus-visible {
+            outline: 2px solid rgba(168, 85, 247, 0.55);
+            outline-offset: 3px;
+        }
+
+        .letter-bouquet-inline span {
+            color: #b06ac8;
+        }
+
         .tl-letter-link {
             display: inline-flex;
             align-items: center;
@@ -2217,6 +2375,925 @@
             font-size: 11px;
         }
 
+        /* ---------- Memory reel ---------- */
+
+        .reel-head {
+            margin: 0 0 18px;
+        }
+
+        .reel-kicker {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            margin: 0 0 8px;
+            font-family: var(--mono);
+            font-size: 8px;
+            letter-spacing: 0.17em;
+            text-transform: uppercase;
+            color: #f0abfc;
+        }
+
+        .reel-kicker span {
+            color: #f9a8d4;
+        }
+
+        .reel-title {
+            margin: 0 0 8px;
+            font-family: var(--serif);
+            font-size: clamp(2rem, 4.4vw, 2.8rem);
+            font-style: italic;
+            font-weight: 500;
+            line-height: 1.05;
+            color: #fbf8ff;
+        }
+
+        .reel-title em {
+            color: #f5d0fe;
+        }
+
+        .reel-sub {
+            max-width: 52ch;
+            margin: 0;
+            font-size: 12.5px;
+            line-height: 1.65;
+            color: #a79fbe;
+        }
+
+        .reel-console {
+            padding: 12px;
+            border-radius: 22px;
+            border: 1px solid rgba(216, 180, 254, 0.18);
+            background:
+                radial-gradient(100% 100% at 50% 0%, rgba(147, 51, 234, 0.12), transparent 58%),
+                linear-gradient(160deg, rgba(27, 23, 47, 0.98), rgba(9, 8, 20, 0.99));
+            box-shadow: 0 24px 60px rgba(0, 0, 0, 0.38), inset 0 1px 0 rgba(255, 255, 255, 0.06);
+        }
+
+        .reel-screen {
+            position: relative;
+            aspect-ratio: 16 / 9;
+            overflow: hidden;
+            border-radius: 14px;
+            border: 1px solid rgba(216, 180, 254, 0.14);
+            background: #05040b;
+            box-shadow:
+                inset 0 0 60px rgba(0, 0, 0, 0.85),
+                inset 0 0 12px rgba(0, 0, 0, 0.9),
+                0 10px 30px rgba(0, 0, 0, 0.35);
+            isolation: isolate;
+        }
+
+        .reel-screen.is-note {
+            background: #0b0814;
+        }
+
+        .reel-scanlines,
+        .reel-glare,
+        .reel-tracking {
+            position: absolute;
+            inset: 0;
+            z-index: 6;
+            pointer-events: none;
+        }
+
+        .reel-scanlines {
+            background: repeating-linear-gradient(
+                to bottom,
+                rgba(255, 255, 255, 0.075) 0,
+                rgba(255, 255, 255, 0.075) 1px,
+                transparent 1px,
+                transparent 3px
+            );
+            opacity: 0.38;
+            mix-blend-mode: overlay;
+        }
+
+        .reel-glare {
+            background:
+                radial-gradient(80% 60% at 22% 12%, rgba(255, 255, 255, 0.14), transparent 55%),
+                radial-gradient(120% 100% at 50% 50%, transparent 52%, rgba(0, 0, 0, 0.55) 100%);
+            opacity: 0.7;
+        }
+
+        .reel-tracking {
+            inset: auto 0 auto;
+            height: 9%;
+            background: linear-gradient(
+                to bottom,
+                transparent,
+                rgba(255, 255, 255, 0.08) 35%,
+                rgba(255, 255, 255, 0.18) 50%,
+                rgba(255, 255, 255, 0.05) 65%,
+                transparent
+            );
+            filter: blur(0.5px);
+            animation: reel-track 9s linear infinite;
+            opacity: 0.55;
+        }
+
+        @keyframes reel-track {
+            from { transform: translateY(-120%); }
+            to { transform: translateY(1350%); }
+        }
+
+        .reel-state {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+        }
+
+        .reel-state[hidden],
+        .reel-load[hidden],
+        .reel-bigplay[hidden],
+        .reel-fs[hidden] {
+            display: none !important;
+        }
+
+        .reel-osd {
+            margin: 0;
+            font-family: var(--mono);
+            font-size: 8px;
+            font-weight: 400;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: rgba(246, 241, 255, 0.88);
+            text-shadow: 0 1px 3px rgba(0, 0, 0, 0.9), 0 0 10px rgba(255, 255, 255, 0.18);
+        }
+
+        .reel-osd-dim {
+            color: rgba(246, 241, 255, 0.46);
+        }
+
+        /* Off / standby */
+
+        .reel-off {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            padding: 26px 20px 20px;
+            text-align: center;
+            background:
+                radial-gradient(circle at 12% 22%, rgba(255, 255, 255, 0.8) 0 0.8px, transparent 1.4px),
+                radial-gradient(circle at 26% 68%, rgba(255, 255, 255, 0.55) 0 0.7px, transparent 1.3px),
+                radial-gradient(circle at 39% 14%, rgba(249, 168, 212, 0.7) 0 0.9px, transparent 1.6px),
+                radial-gradient(circle at 58% 38%, rgba(255, 255, 255, 0.7) 0 0.7px, transparent 1.4px),
+                radial-gradient(circle at 73% 18%, rgba(196, 181, 253, 0.8) 0 0.8px, transparent 1.5px),
+                radial-gradient(circle at 84% 62%, rgba(255, 255, 255, 0.6) 0 0.7px, transparent 1.3px),
+                radial-gradient(circle at 92% 28%, rgba(249, 168, 212, 0.75) 0 0.8px, transparent 1.5px),
+                radial-gradient(circle at 68% 82%, rgba(255, 255, 255, 0.5) 0 0.7px, transparent 1.3px),
+                radial-gradient(circle at 18% 86%, rgba(196, 181, 253, 0.6) 0 0.7px, transparent 1.3px),
+                radial-gradient(90% 80% at 50% 0%, rgba(147, 51, 234, 0.22), transparent 62%),
+                linear-gradient(180deg, #0c0919 0%, #05040c 100%);
+        }
+
+        .reel-off > .reel-osd {
+            position: absolute;
+            top: 11px;
+            left: 13px;
+        }
+
+        .reel-off-title {
+            margin: 0 0 4px;
+            font-family: var(--serif);
+            font-size: clamp(1.35rem, 3vw, 1.75rem);
+            font-style: italic;
+            font-weight: 500;
+            line-height: 1.1;
+            color: #fbf8ff;
+        }
+
+        .reel-off-copy {
+            max-width: 34ch;
+            margin: 0 0 13px;
+            font-size: 11px;
+            line-height: 1.5;
+            color: #b8b1d1;
+        }
+
+        .reel-load {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            min-height: 34px;
+            padding: 0 16px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: linear-gradient(110deg, #eadcff 0%, #f0abfc 55%, #f9a8d4 100%);
+            color: #251437;
+            font-family: var(--mono);
+            font-size: 7.5px;
+            font-weight: 500;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            box-shadow: 0 10px 26px rgba(240, 171, 252, 0.22), inset 0 1px 0 rgba(255, 255, 255, 0.65);
+            transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.3s ease;
+        }
+
+        .reel-load:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 16px 34px rgba(240, 171, 252, 0.3), inset 0 1px 0 rgba(255, 255, 255, 0.7);
+        }
+
+        .reel-load:active {
+            transform: translateY(0) scale(0.98);
+        }
+
+        .reel-load span {
+            font-size: 11px;
+            line-height: 1;
+        }
+
+        /* Film-leader countdown */
+
+        .reel-count {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            background:
+                radial-gradient(circle at center, rgba(255, 255, 255, 0.07) 0%, rgba(5, 4, 12, 0.86) 72%),
+                #0e0b15;
+        }
+
+        .reel-cross {
+            position: absolute;
+            background: rgba(255, 255, 255, 0.16);
+            pointer-events: none;
+        }
+
+        .reel-cross-x {
+            left: 0;
+            right: 0;
+            top: 50%;
+            height: 1px;
+        }
+
+        .reel-cross-y {
+            top: 0;
+            bottom: 0;
+            left: 50%;
+            width: 1px;
+        }
+
+        .reel-ring {
+            display: grid;
+            place-items: center;
+            width: clamp(76px, 22%, 116px);
+            aspect-ratio: 1;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.36);
+            box-shadow: 0 0 0 8px rgba(255, 255, 255, 0.02), 0 0 32px rgba(255, 255, 255, 0.07);
+            position: relative;
+            z-index: 2;
+        }
+
+        .reel-ring::after {
+            content: '';
+            position: absolute;
+            inset: 11%;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+        }
+
+        .reel-ring span {
+            font-family: var(--serif);
+            font-size: clamp(2.8rem, 7vw, 4.4rem);
+            font-weight: 500;
+            line-height: 1;
+            color: #fff;
+            text-shadow: 0 2px 18px rgba(255, 255, 255, 0.2);
+        }
+
+        .reel-count-label {
+            margin: 10px 0 0;
+            font-family: var(--serif);
+            font-size: 1.3rem;
+            font-style: italic;
+            color: rgba(250, 247, 255, 0.9);
+            position: relative;
+            z-index: 2;
+        }
+
+        .reel-count-osd {
+            position: absolute;
+            bottom: 11px;
+            left: 13px;
+        }
+
+        /* Playing */
+
+        .reel-play {
+            overflow: hidden;
+            background: #000;
+        }
+
+        .reel-bg {
+            position: absolute;
+            inset: -10%;
+            width: 120%;
+            height: 120%;
+            object-fit: cover;
+            filter: blur(20px) saturate(1.15) brightness(0.42);
+            opacity: 0.85;
+            transform: scale(1.04);
+        }
+
+        .reel-video {
+            position: absolute;
+            inset: 0;
+            z-index: 1;
+            width: 100%;
+            height: 100%;
+            object-fit: contain;
+            background: transparent;
+            cursor: pointer;
+        }
+
+        .reel-warm {
+            position: absolute;
+            inset: 0;
+            z-index: 2;
+            pointer-events: none;
+            background:
+                linear-gradient(to top, rgba(5, 4, 12, 0.72) 0%, transparent 32%, rgba(5, 4, 12, 0.26) 100%),
+                radial-gradient(100% 100% at 50% 50%, transparent 55%, rgba(5, 4, 12, 0.5) 100%);
+        }
+
+        .reel-osd-row {
+            position: absolute;
+            left: 12px;
+            right: 12px;
+            z-index: 4;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 12px;
+            font-family: var(--mono);
+            font-size: 7.5px;
+            letter-spacing: 0.15em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.9);
+            text-shadow: 0 1px 4px rgba(0, 0, 0, 0.9);
+        }
+
+        .reel-osd-top {
+            top: 10px;
+            padding-right: 32px;
+        }
+
+        .reel-osd-bottom {
+            bottom: 10px;
+            flex-direction: column;
+            align-items: flex-start;
+            gap: 2px;
+        }
+
+        .reel-date {
+            font-size: 8px;
+            letter-spacing: 0.18em;
+            color: rgba(255, 255, 255, 0.86);
+        }
+
+        .reel-caption {
+            font-family: var(--serif);
+            font-size: 12px;
+            font-style: italic;
+            letter-spacing: 0.01em;
+            text-transform: none;
+            color: rgba(255, 255, 255, 0.94);
+        }
+
+        .reel-fs {
+            position: absolute;
+            top: 8px;
+            right: 8px;
+            z-index: 8;
+            display: grid;
+            place-items: center;
+            width: 24px;
+            height: 24px;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(5, 4, 12, 0.5);
+            color: rgba(255, 255, 255, 0.75);
+            backdrop-filter: blur(6px);
+            transition: background 0.3s ease, color 0.3s ease;
+        }
+
+        .reel-fs:hover {
+            background: rgba(240, 171, 252, 0.16);
+            color: #fff;
+        }
+
+        .reel-fs svg {
+            width: 11px;
+            height: 11px;
+        }
+
+        .reel-bigplay {
+            position: absolute;
+            inset: 0;
+            z-index: 5;
+            display: grid;
+            place-items: center;
+            width: 54px;
+            height: 54px;
+            margin: auto;
+            border-radius: 50%;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            background: rgba(7, 6, 16, 0.58);
+            color: #fff;
+            backdrop-filter: blur(8px);
+            box-shadow: 0 12px 34px rgba(0, 0, 0, 0.45);
+            transition: transform 0.25s ease, background 0.25s ease;
+        }
+
+        .reel-bigplay:hover {
+            transform: scale(1.06);
+            background: rgba(240, 171, 252, 0.2);
+        }
+
+        .reel-bigplay svg {
+            width: 18px;
+            height: 18px;
+            margin-left: 3px;
+        }
+
+        /* Note at the end of the tape */
+
+        .reel-note {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            gap: 9px;
+            padding: 12px;
+            overflow-y: auto;
+            background:
+                radial-gradient(circle at 18% 18%, rgba(255, 255, 255, 0.7) 0 0.8px, transparent 1.4px),
+                radial-gradient(circle at 78% 26%, rgba(249, 168, 212, 0.6) 0 0.8px, transparent 1.4px),
+                radial-gradient(circle at 88% 78%, rgba(255, 255, 255, 0.5) 0 0.7px, transparent 1.3px),
+                radial-gradient(100% 100% at 50% 0%, rgba(147, 51, 234, 0.18), transparent 60%),
+                #0b0814;
+        }
+
+        .reel-note-card {
+            position: relative;
+            width: min(410px, 100%);
+            padding: 16px 20px 14px;
+            border-radius: 9px;
+            background:
+                repeating-linear-gradient(to bottom, transparent 0, transparent 21px, rgba(157, 137, 121, 0.22) 22px),
+                linear-gradient(160deg, #f7f2e8, #efe5d8);
+            background-position: 0 12px, 0 0;
+            color: #2b2233;
+            box-shadow: 0 16px 34px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.8);
+            transform: rotate(-0.5deg);
+        }
+
+        .reel-note-card::before {
+            content: '';
+            position: absolute;
+            top: -6px;
+            left: 50%;
+            width: 54px;
+            height: 12px;
+            border-radius: 2px;
+            background: rgba(240, 171, 252, 0.32);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transform: translateX(-50%) rotate(1.4deg);
+            backdrop-filter: blur(2px);
+        }
+
+        .reel-note-kicker {
+            margin: 0 0 4px;
+            font-family: var(--mono);
+            font-size: 6.5px;
+            letter-spacing: 0.16em;
+            text-transform: uppercase;
+            color: #8a708f;
+        }
+
+        .reel-note-card h4 {
+            margin: 0 0 4px;
+            font-family: var(--serif);
+            font-size: 1.5rem;
+            font-style: italic;
+            font-weight: 600;
+            line-height: 1;
+            color: #3b2b44;
+        }
+
+        .reel-note-card p {
+            margin: 0;
+            font-family: var(--serif);
+            font-size: 13.5px;
+            line-height: 1.48;
+            color: #3d3344;
+        }
+
+        .reel-note-sign {
+            margin-top: 5px !important;
+            text-align: right;
+            font-style: italic;
+        }
+
+        .reel-note-sign span {
+            font-size: 1.05em;
+        }
+
+        .reel-again {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            min-height: 26px;
+            padding: 0 12px;
+            border-radius: 999px;
+            border: 1px solid rgba(255, 255, 255, 0.14);
+            background: rgba(255, 255, 255, 0.05);
+            font-family: var(--mono);
+            font-size: 6.5px;
+            letter-spacing: 0.14em;
+            text-transform: uppercase;
+            color: #e9d5ff;
+            transition: background 0.3s ease, border-color 0.3s ease, transform 0.3s ease;
+        }
+
+        .reel-again:hover {
+            border-color: rgba(240, 171, 252, 0.3);
+            background: rgba(240, 171, 252, 0.12);
+            transform: translateY(-1px);
+        }
+
+        /* VCR deck */
+
+        .reel-deck {
+            margin-top: 10px;
+            padding: 10px 12px 9px;
+            border-radius: 14px;
+            border: 1px solid rgba(216, 180, 254, 0.12);
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, 0.045), rgba(255, 255, 255, 0.012)),
+                rgba(8, 7, 18, 0.65);
+        }
+
+        .reel-slot {
+            position: relative;
+            height: 54px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            background:
+                linear-gradient(180deg, rgba(0, 0, 0, 0.7), rgba(22, 18, 36, 0.45)),
+                #05040b;
+            box-shadow: inset 0 4px 12px rgba(0, 0, 0, 0.85), inset 0 -1px 0 rgba(255, 255, 255, 0.04);
+            overflow: hidden;
+        }
+
+        .reel-slot::after {
+            content: '';
+            position: absolute;
+            left: 8%;
+            right: 8%;
+            bottom: 5px;
+            height: 2px;
+            border-radius: 2px;
+            background: linear-gradient(90deg, transparent, rgba(240, 171, 252, 0.32), transparent);
+        }
+
+        .reel-cassette {
+            position: absolute;
+            left: 50%;
+            bottom: 3px;
+            z-index: 2;
+            width: 152px;
+            height: 46px;
+            padding: 5px 8px;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            background:
+                linear-gradient(180deg, rgba(255, 255, 255, 0.12), transparent 34%),
+                linear-gradient(150deg, #342d4a, #161022 60%, #0d0915);
+            box-shadow: 0 8px 18px rgba(0, 0, 0, 0.55), inset 0 1px 0 rgba(255, 255, 255, 0.14);
+            cursor: pointer;
+            transform: translateX(-50%);
+            transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.4s ease;
+        }
+
+        .reel-cassette:hover {
+            transform: translateX(-50%) translateY(-3px);
+        }
+
+        .reel-cassette:focus-visible {
+            outline: 2px solid rgba(240, 171, 252, 0.9);
+            outline-offset: 3px;
+        }
+
+        .reel-cassette.is-inserting {
+            transform: translateX(-50%) translateY(32px) scale(0.9);
+            opacity: 0;
+            pointer-events: none;
+        }
+
+        .reel-label {
+            position: absolute;
+            top: 4px;
+            left: 7px;
+            right: 7px;
+            display: flex;
+            flex-direction: column;
+            gap: 1px;
+            padding: 2px 5px;
+            border-radius: 3px;
+            background: #f1e9da;
+            color: #2b2233;
+            font-family: var(--serif);
+            font-size: 9px;
+            font-weight: 600;
+            line-height: 1;
+            box-shadow: inset 0 0 0 1px rgba(120, 96, 100, 0.18);
+        }
+
+        .reel-label em {
+            font-family: var(--mono);
+            font-size: 5px;
+            font-style: normal;
+            font-weight: 400;
+            letter-spacing: 0.05em;
+            color: #7b6b7d;
+        }
+
+        .reel-spools {
+            position: absolute;
+            left: 50%;
+            bottom: 4px;
+            display: flex;
+            gap: 14px;
+            transform: translateX(-50%);
+        }
+
+        .reel-spools i {
+            width: 13px;
+            height: 13px;
+            border-radius: 50%;
+            border: 2px solid rgba(255, 255, 255, 0.32);
+            background: radial-gradient(circle, #c4b5fd 0 2px, #221b33 3px 100%);
+            box-shadow: inset 0 0 0 2px rgba(0, 0, 0, 0.4);
+        }
+
+        .reel-deck-row {
+            display: flex;
+            align-items: center;
+            gap: 9px;
+            margin-top: 9px;
+        }
+
+        .reel-led {
+            flex: none;
+            width: 7px;
+            height: 7px;
+            border-radius: 50%;
+            background: #373043;
+            box-shadow: inset 0 1px 2px rgba(0, 0, 0, 0.8);
+            transition: background 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .reel-led.is-on {
+            background: #f472b6;
+            box-shadow: 0 0 7px #f472b6, 0 0 15px rgba(244, 114, 182, 0.65);
+        }
+
+        .reel-buttons {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-end;
+            gap: 4px;
+            margin-left: auto;
+        }
+
+        .reel-btn {
+            display: grid;
+            place-items: center;
+            width: 30px;
+            height: 26px;
+            border-radius: 6px;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            background: linear-gradient(180deg, #241e35, #120f1e);
+            color: #cbbfe4;
+            box-shadow: 0 2px 0 rgba(0, 0, 0, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+            transition: color 0.25s ease, border-color 0.25s ease, transform 0.15s ease, box-shadow 0.15s ease;
+        }
+
+        .reel-btn:hover {
+            color: #fff;
+            border-color: rgba(240, 171, 252, 0.3);
+            transform: translateY(-1px);
+        }
+
+        .reel-btn:active {
+            transform: translateY(1px);
+            box-shadow: inset 0 2px 4px rgba(0, 0, 0, 0.55);
+        }
+
+        .reel-btn svg {
+            width: 11px;
+            height: 11px;
+        }
+
+        .reel-music-btn[aria-pressed="true"] {
+            color: #f9a8d4;
+            border-color: rgba(249, 168, 212, 0.32);
+            box-shadow: 0 0 12px rgba(249, 168, 212, 0.16), inset 0 1px 0 rgba(255, 255, 255, 0.09);
+        }
+
+        .reel-hint {
+            margin: 7px 0 0;
+            font-family: var(--mono);
+            font-size: 6.5px;
+            letter-spacing: 0.12em;
+            line-height: 1.5;
+            text-transform: uppercase;
+            color: #7f739b;
+        }
+
+        .reel-credit {
+            margin: 13px 0 0;
+            font-family: var(--mono);
+            font-size: 6.5px;
+            letter-spacing: 0.1em;
+            line-height: 1.6;
+            text-align: center;
+            text-transform: uppercase;
+            color: #746791;
+        }
+
+        .reel-credit em {
+            font-style: normal;
+            color: #b8aed2;
+        }
+
+        /* Reel full screen */
+
+        .reel-console:fullscreen {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            width: 100vw;
+            height: 100vh;
+            padding: 18px;
+            border: 0;
+            border-radius: 0;
+            background: #05040e;
+        }
+
+        .reel-console:fullscreen .reel-screen {
+            flex: 1 1 auto;
+            width: 100%;
+            max-height: none;
+            aspect-ratio: auto;
+        }
+
+        .reel-console:fullscreen .reel-deck {
+            flex: none;
+            width: min(620px, 100%);
+            margin: 12px auto 0;
+        }
+
+        @media (max-width: 640px) {
+            .reel-head {
+                margin-bottom: 13px;
+            }
+
+            .reel-title {
+                font-size: 1.85rem;
+            }
+
+            .reel-sub {
+                font-size: 11.5px;
+            }
+
+            .reel-console {
+                padding: 9px;
+                border-radius: 18px;
+            }
+
+            .reel-screen {
+                border-radius: 11px;
+            }
+
+            .reel-off {
+                padding: 20px 14px 14px;
+            }
+
+            .reel-off-title {
+                font-size: 1.25rem;
+            }
+
+            .reel-off-copy {
+                font-size: 10px;
+            }
+
+            .reel-load {
+                min-height: 30px;
+                padding: 0 13px;
+                font-size: 6.5px;
+            }
+
+            .reel-osd {
+                font-size: 6.5px;
+            }
+
+            .reel-osd-row {
+                font-size: 6px;
+            }
+
+            .reel-date {
+                font-size: 6.5px;
+            }
+
+            .reel-caption {
+                font-size: 10px;
+            }
+
+            .reel-deck {
+                padding: 8px 9px 8px;
+            }
+
+            .reel-slot {
+                height: 48px;
+            }
+
+            .reel-cassette {
+                bottom: 2px;
+                width: 138px;
+                height: 42px;
+            }
+
+            .reel-label {
+                font-size: 8.5px;
+            }
+
+            .reel-spools i {
+                width: 12px;
+                height: 12px;
+            }
+
+            .reel-btn {
+                width: 27px;
+                height: 24px;
+            }
+
+            .reel-hint {
+                font-size: 6px;
+            }
+
+            .reel-note {
+                padding: 8px;
+                gap: 6px;
+            }
+
+            .reel-note-card {
+                padding: 11px 14px 10px;
+            }
+
+            .reel-note-kicker {
+                display: none;
+            }
+
+            .reel-note-card h4 {
+                font-size: 1.15rem;
+            }
+
+            .reel-note-card p {
+                font-size: 11px;
+                line-height: 1.4;
+            }
+
+            .reel-again {
+                min-height: 23px;
+                font-size: 6px;
+            }
+
+            .reel-credit {
+                font-size: 6px;
+            }
+        }
+
+        @media (max-width: 380px) {
+            .reel-btn {
+                width: 25px;
+                height: 23px;
+            }
+
+            .reel-buttons {
+                gap: 3px;
+            }
+
+            .reel-hint {
+                display: none;
+            }
+        }
+
         /* ---------- Responsive ---------- */
 
         @media (max-width: 899px) {
@@ -2531,6 +3608,30 @@
             .letter-signoff {
                 margin-top: 22px;
                 font-size: 18px;
+            }
+
+            .letter-bouquet {
+                margin-top: 18px;
+            }
+
+            .letter-bouquet-link {
+                gap: 9px;
+                padding: 9px 11px;
+            }
+
+            .letter-bouquet-icon {
+                width: 27px;
+                height: 27px;
+                font-size: 12px;
+            }
+
+            .letter-bouquet-label {
+                font-size: 14px;
+            }
+
+            .letter-copy .letter-all-section {
+                margin-top: 22px;
+                padding-top: 17px;
             }
 
             .timeline-letters {
@@ -3059,12 +4160,12 @@
                     <span class="nav-text">Our timeline</span>
                 </button>
 
-                <button class="nav-btn" id="lettersBtn" type="button" aria-label="Read our old monthly letters" title="Read our old monthly letters">
+                <button class="nav-btn" id="lettersBtn" type="button" aria-label="Read our letters" title="Read our letters">
                     <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
                         <rect x="3" y="5" width="18" height="14" rx="3"></rect>
                         <path d="M3.8 6.4 12 12.6l8.2-6.2"></path>
                     </svg>
-                    <span class="nav-text">Old letters</span>
+                    <span class="nav-text">Our letters</span>
                 </button>
 
                 <button class="nav-btn" id="moreBtn" type="button" aria-label="More of us — birthday, playlist, Romeo log, memory vault, old websites" title="More of us">
@@ -3148,6 +4249,15 @@
                             <path d="M20.8 8.6c0 5.2-8.8 11-8.8 11s-8.8-5.8-8.8-11a4.4 4.4 0 0 1 8.8-1.2 4.4 4.4 0 0 1 8.8 1.2Z"></path>
                         </svg>
                         Open our timeline
+                    </button>
+                    <button class="btn btn-reel" id="openReelBtn" type="button">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2.8" y="6.2" width="18.4" height="11.6" rx="2.4"></rect>
+                            <circle cx="8.4" cy="12" r="2"></circle>
+                            <circle cx="15.6" cy="12" r="2"></circle>
+                            <path d="M10.4 12h3.2M6 17.8h12"></path>
+                        </svg>
+                        Play our memory reel
                     </button>
                     <button class="btn btn-ghost" id="rebloomBtn" type="button">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -3260,7 +4370,7 @@
 
             <p class="modal-kicker">A little universe, just for you</p>
             <h2 class="modal-title" id="introTitle">Hi, <em>mahal.</em></h2>
-            <p class="intro-body">Welcome to our timeline, old letters, our playlist &amp; memories together — <strong>updated for our 9th monthsary</strong>. Nine months of us, and this whole sky is still yours.</p>
+            <p class="intro-body">Welcome to our timeline, our letters, our playlist &amp; memories together - <strong>updated for our 9th monthsary</strong>. Nine months of us, and this whole sky is still yours.</p>
             <p class="intro-aside"><span class="mini-heart" aria-hidden="true">♥</span><span id="introDays">7 days until our favorite day</span></p>
 
             <button class="btn btn-primary btn-wide" id="enterBtn" type="button">
@@ -3395,6 +4505,7 @@
                         </p>
                         <h3>Our next favorite chapter</h3>
                         <p>I'm counting every second until our 9th. And I'd still choose you in every universe.</p>
+                        <button class="tl-letter-link" type="button" data-letter-month="9">Read our 9th letter <span aria-hidden="true">→</span></button>
                     </div>
                 </li>
             </ol>
@@ -3406,7 +4517,7 @@
             </div>
 
             <button class="timeline-letters" id="timelineLettersBtn" type="button">
-                <span>Looking for our old monthly letters? Read them here</span>
+                <span>Read every monthsary letter — the whole story in one place</span>
                 <span class="timeline-letters-arrow" aria-hidden="true">→</span>
             </button>
         </div>
@@ -3414,7 +4525,7 @@
 
     <div class="modal-layer" id="lettersLayer" role="dialog" aria-modal="true" aria-labelledby="lettersTitle" aria-hidden="true" inert>
         <div class="modal-card letters-card">
-            <button class="modal-x" id="lettersClose" type="button" aria-label="Close our old letters">
+            <button class="modal-x" id="lettersClose" type="button" aria-label="Close our letters">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" aria-hidden="true">
                     <path d="M6 6l12 12M18 6L6 18"></path>
                 </svg>
@@ -3422,9 +4533,9 @@
 
             <div class="letters-top">
                 <div class="modal-head">
-                    <p class="modal-kicker">Keepsakes · the months before this one</p>
-                    <h2 class="modal-title" id="lettersTitle">Our <em>old letters.</em></h2>
-                    <p class="modal-sub">Every month I wrote you something. Seven little time capsules, still here, still yours.</p>
+                    <p class="modal-kicker">Keepsakes · every month, kept</p>
+                    <h2 class="modal-title" id="lettersTitle">Our <em>letters.</em></h2>
+                    <p class="modal-sub">Every month I wrote you something. Eight little time capsules, still here, still yours.</p>
                 </div>
 
                 <div class="letter-tabs" id="letterTabs" role="tablist" aria-label="Choose a monthsary letter">
@@ -3434,16 +4545,19 @@
                     <button class="letter-tab" type="button" role="tab" aria-controls="letterSheet" data-month="5" aria-selected="false">5th <span>Aug 14</span></button>
                     <button class="letter-tab" type="button" role="tab" aria-controls="letterSheet" data-month="6" aria-selected="false">6th <span>Sep 14</span></button>
                     <button class="letter-tab" type="button" role="tab" aria-controls="letterSheet" data-month="7" aria-selected="false">7th <span>Oct 14</span></button>
-                    <button class="letter-tab" type="button" role="tab" aria-controls="letterSheet" data-month="8" aria-selected="true">8th <span>Nov 14</span></button>
+                    <button class="letter-tab" type="button" role="tab" aria-controls="letterSheet" data-month="8" aria-selected="false">8th <span>Nov 14</span></button>
+                    <button class="letter-tab" type="button" role="tab" aria-controls="letterSheet" data-month="9" aria-selected="true">9th <span>Dec 14</span></button>
+                    <button class="letter-tab" type="button" role="tab" aria-controls="letterSheet" data-month="all" aria-selected="false">All <span>2nd–9th</span></button>
                 </div>
             </div>
 
             <div class="letters-scroll" id="lettersScroll">
                 <article class="letter-sheet" id="letterSheet" role="tabpanel">
-                    <p class="letter-month" id="letterMonth" aria-live="polite">8th monthsary · November 14, 2026</p>
+                    <p class="letter-month" id="letterMonth" aria-live="polite">9th monthsary · December 14, 2026</p>
                     <h3 class="letter-greeting" id="letterGreeting">My Dearest Mahal,</h3>
                     <div class="letter-copy" id="letterCopy"></div>
-                    <p class="letter-signoff">Nagmamahal nang buong puso,<br><span>JL</span></p>
+                    <p class="letter-signoff" id="letterSignoff">Nagmamahal nang buong puso,<br><span>JL</span></p>
+                    <div class="letter-bouquet" id="letterBouquet" hidden></div>
                     <div class="letter-foot">
                         <span>written for you · kept forever</span>
                         <span class="letter-foot-heart" aria-hidden="true">♥</span>
@@ -3465,7 +4579,7 @@
                 <div class="modal-head">
                     <p class="modal-kicker">The rest of our little universe</p>
                     <h2 class="modal-title" id="moreTitle">More <em>of us.</em></h2>
-                    <p class="modal-sub">Your birthday letter, our soundtrack, the Romeo log, our memory vault, and the little sites before this one.</p>
+                    <p class="modal-sub">Your birthday letter, our memory reel, the vault, our soundtrack, the Romeo log, and the little sites before this one.</p>
                 </div>
 
                 <div class="more-tabs" id="moreTabs" role="tablist" aria-label="More of us">
@@ -3483,6 +4597,15 @@
                             <path d="M3.5 10.4h17"></path>
                         </svg>
                         Memory vault
+                    </button>
+                    <button class="more-tab" id="moreTabReel" type="button" role="tab" aria-controls="morePanelReel" aria-selected="false" tabindex="-1" data-more-tab="reel">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                            <rect x="2.8" y="6.2" width="18.4" height="11.6" rx="2.4"></rect>
+                            <circle cx="8.4" cy="12" r="2"></circle>
+                            <circle cx="15.6" cy="12" r="2"></circle>
+                            <path d="M10.4 12h3.2M6 17.8h12"></path>
+                        </svg>
+                        Memory reel
                     </button>
                     <button class="more-tab" id="moreTabPlaylist" type="button" role="tab" aria-controls="morePanelPlaylist" aria-selected="false" tabindex="-1" data-more-tab="playlist">
                         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -3551,6 +4674,125 @@
                             </svg>
                         </a>
                     </div>
+                </section>
+
+                <section class="more-panel" id="morePanelReel" role="tabpanel" aria-labelledby="moreTabReel" data-more-panel="reel" hidden>
+                    <div class="reel-head">
+                        <p class="reel-kicker"><span aria-hidden="true">✦</span> Memory reel · tape 09</p>
+                        <h3 class="reel-title">Press play on <em>us.</em></h3>
+                        <p class="reel-sub">A little VHS dream pulled from the vault — one song, one reel, and the softest frames we kept.</p>
+                    </div>
+
+                    <div class="reel-console" id="reelConsole">
+                        <div class="reel-screen" id="reelScreen">
+                            <div class="reel-scanlines" aria-hidden="true"></div>
+                            <div class="reel-tracking" aria-hidden="true"></div>
+                            <div class="reel-glare" aria-hidden="true"></div>
+
+                            <div class="reel-state reel-off" id="reelOff">
+                                <p class="reel-osd reel-osd-dim">CH 09 · NO SIGNAL</p>
+                                <p class="reel-off-title">A tape from the vault.</p>
+                                <p class="reel-off-copy">One song, one little reel, and every version of us it keeps.</p>
+                                <button class="reel-load" id="reelLoad" type="button">Insert our tape <span aria-hidden="true">→</span></button>
+                            </div>
+
+                            <div class="reel-state reel-count" id="reelCount" hidden>
+                                <span class="reel-cross reel-cross-x"></span>
+                                <span class="reel-cross reel-cross-y"></span>
+                                <div class="reel-ring"><span id="reelNumber">3</span></div>
+                                <p class="reel-count-label">for my mahal</p>
+                                <p class="reel-osd reel-osd-dim reel-count-osd">FILM LEADER · 09</p>
+                            </div>
+
+                            <div class="reel-state reel-play" id="reelPlay" hidden>
+                                <img class="reel-bg" src="media/memories-poster.jpg" alt="" aria-hidden="true">
+                                <video class="reel-video" id="reelVideo" src="media/memories.mp4" poster="media/memories-poster.jpg" playsinline muted preload="metadata" aria-label="Our memory reel — a photo booth strip of us"></video>
+                                <div class="reel-warm" aria-hidden="true"></div>
+                                <div class="reel-osd-row reel-osd-top">
+                                    <span id="reelStatus">▶ PLAY</span>
+                                    <span id="reelTimecode">00:00 / 00:11</span>
+                                </div>
+                                <div class="reel-osd-row reel-osd-bottom">
+                                    <span class="reel-date">JUL 25 2026</span>
+                                    <span class="reel-caption">oldmoon · the strip we kept</span>
+                                </div>
+                                <button class="reel-fs" id="reelFs" type="button" aria-label="Play the reel in full screen" title="Full screen">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M8 3H3v5M16 3h5v5M21 16v5h-5M3 16v5h5"></path>
+                                    </svg>
+                                </button>
+                                <button class="reel-bigplay" id="reelBigPlay" type="button" aria-label="Play the reel" hidden>
+                                    <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                        <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                                    </svg>
+                                </button>
+                            </div>
+
+                            <div class="reel-state reel-note" id="reelNote" hidden>
+                                <article class="reel-note-card">
+                                    <p class="reel-note-kicker">a note tucked in the sleeve</p>
+                                    <h4>for my mahal,</h4>
+                                    <p>Nine months in, and this little strip is still one of my favorite things we own. Thank you for being the softest part of every ordinary day.</p>
+                                    <p class="reel-note-sign">happy 9th, mahal.<br><span>always, JL</span></p>
+                                </article>
+                                <button class="reel-again" id="reelAgain" type="button">Rewind &amp; play again</button>
+                            </div>
+                        </div>
+
+                        <div class="reel-deck">
+                            <div class="reel-slot">
+                                <div class="reel-cassette" id="reelCassette" role="button" tabindex="0" aria-label="Insert our memory tape">
+                                    <span class="reel-label">ours <em>jul ’26 — forever</em></span>
+                                    <span class="reel-spools" aria-hidden="true"><i></i><i></i></span>
+                                </div>
+                            </div>
+                            <div class="reel-deck-row">
+                                <span class="reel-led" id="reelLed" aria-hidden="true"></span>
+                                <div class="reel-buttons" role="group" aria-label="Memory reel controls">
+                                    <button class="reel-btn" id="reelRew" type="button" aria-label="Rewind and restart the reel" title="Rewind">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                            <polygon points="11 19 2 12 11 5 11 19"></polygon>
+                                            <polygon points="22 19 13 12 22 5 22 19"></polygon>
+                                        </svg>
+                                    </button>
+                                    <button class="reel-btn" id="reelPlayBtn" type="button" aria-label="Play the reel" title="Play">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                            <polygon points="6 4 20 12 6 20 6 4"></polygon>
+                                        </svg>
+                                    </button>
+                                    <button class="reel-btn" id="reelPauseBtn" type="button" aria-label="Pause the reel" title="Pause">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                            <rect x="6" y="4" width="4" height="16"></rect>
+                                            <rect x="14" y="4" width="4" height="16"></rect>
+                                        </svg>
+                                    </button>
+                                    <button class="reel-btn" id="reelFwd" type="button" aria-label="Skip to the end of the reel" title="Forward">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                            <polygon points="13 19 22 12 13 5 13 19"></polygon>
+                                            <polygon points="2 19 11 12 2 5 2 19"></polygon>
+                                        </svg>
+                                    </button>
+                                    <button class="reel-btn" id="reelEject" type="button" aria-label="Eject the tape and read the note" title="Eject">
+                                        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                                            <polygon points="12 5 4 14 20 14 12 5"></polygon>
+                                            <rect x="4" y="17" width="16" height="2.5"></rect>
+                                        </svg>
+                                    </button>
+                                    <button class="reel-btn reel-music-btn" id="reelMusicBtn" type="button" aria-pressed="true" aria-label="Toggle Project Romeo music" title="Project Romeo music">
+                                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                            <path d="M9 18V5l12-2v13"></path>
+                                            <circle cx="6" cy="18" r="3" fill="currentColor"></circle>
+                                            <circle cx="18" cy="16" r="3" fill="currentColor"></circle>
+                                        </svg>
+                                    </button>
+                                </div>
+                            </div>
+                            <p class="reel-hint" id="reelHint" role="status" aria-live="polite">The tape is ready when you are.</p>
+                        </div>
+                    </div>
+
+                    <p class="reel-credit"><span aria-hidden="true">♪</span> Project Romeo · <em>“kalapastangan, shortly covered.”</em> by kaeiru</p>
+                    <audio id="reelMusic" src="media/project-romeo.mp3" loop preload="metadata"></audio>
                 </section>
 
                 <section class="more-panel" id="morePanelPlaylist" role="tabpanel" aria-labelledby="moreTabPlaylist" data-more-panel="playlist" hidden>
@@ -3693,6 +4935,8 @@
     var letterMonth = $('letterMonth');
     var letterGreeting = $('letterGreeting');
     var letterCopy = $('letterCopy');
+    var letterBouquet = $('letterBouquet');
+    var letterSignoff = $('letterSignoff');
     var cdDays = $('cdDays');
     var cdHours = $('cdHours');
     var cdMins = $('cdMins');
@@ -3702,12 +4946,39 @@
     var toastText = $('toastText');
     var bgm = $('bgm');
 
+    /* ---------- Memory reel elements ---------- */
+    var openReelBtn = $('openReelBtn');
+    var reelConsole = $('reelConsole');
+    var reelScreen = $('reelScreen');
+    var reelOff = $('reelOff');
+    var reelCount = $('reelCount');
+    var reelNumber = $('reelNumber');
+    var reelPlay = $('reelPlay');
+    var reelNote = $('reelNote');
+    var reelVideo = $('reelVideo');
+    var reelStatus = $('reelStatus');
+    var reelTimecode = $('reelTimecode');
+    var reelFs = $('reelFs');
+    var reelBigPlay = $('reelBigPlay');
+    var reelAgain = $('reelAgain');
+    var reelLoad = $('reelLoad');
+    var reelCassette = $('reelCassette');
+    var reelLed = $('reelLed');
+    var reelHint = $('reelHint');
+    var reelMusicBtn = $('reelMusicBtn');
+    var reelMusic = $('reelMusic');
+    var reelRew = $('reelRew');
+    var reelPlayBtn = $('reelPlayBtn');
+    var reelPauseBtn = $('reelPauseBtn');
+    var reelFwd = $('reelFwd');
+    var reelEject = $('reelEject');
+
     /* ---------- Date & time of our 9th ---------- */
     /* December 14, 2026 · 12:00 AM Asia/Manila (UTC+8) */
     var TARGET_TIME = Date.UTC(2026, 11, 13, 16, 0, 0);
     var PIN_CODE = '031426';
 
-    /* ---------- Old monthly letters ---------- */
+    /* ---------- Our monthly letters ---------- */
     var LETTERS = {
     "2": {
         "month": "2nd monthsary",
@@ -3879,8 +5150,64 @@
             "Here's to more monthsaries, more memories, more laughter, more adventures, and more years together. Whatever challenges come our way, I hope we continue to hold each other's hands and choose one another.",
             "I love you so much, mahal ko. More than words can explain. I'm not going anywhere just because things get difficult. You're my love, my comfort, my happiness, and the person I want to keep choosing every day. Happy 8th Monthsary po ulit, my baby! Always remember that you are loved, appreciated, cherished, and never taken for granted. Mwaaaaa! I love you endlessly!"
         ]
+    },
+    "9": {
+        "month": "9th monthsary",
+        "date": "December 14, 2026",
+        "greeting": "To My Mahal, My Favorite Person, and My Forever Love,",
+        "signoff": ["With all my love,", "Your loving JL"],
+        "body": [
+            "Happy 9th Monthsary, mahal ko! ❤️",
+            "Nine months na tayo, and honestly, I still feel so lucky and grateful that I have you in my life. Ang dami na nating napagdaanan in these past months, the happy moments, misunderstandings, little arguments, challenges, and countless memories. But despite everything, here we are, still choosing each other and continuing to grow together.",
+            "Mahal, I want to thank you for staying, for understanding me, for being patient with me, and for loving me even on the days when I don't always know how to express myself properly. I know I'm not a perfect partner. There are times when my overthinking, jealousy, and worries get the best of me, and sometimes I unintentionally make things difficult for you. I'm genuinely sorry for those moments. I don't want you to feel like you always have to reassure me or carry the weight of my thoughts. I want to become someone who gives you peace, comfort, and a love that you never have to question.",
+            "I want you to know that you don't have to be available all the time just to make me happy. You have your own responsibilities, dreams, priorities, and personal time, and I will always respect that. Even when we're both busy, even when we cannot talk as much as we want to, and even when distance or circumstances make things difficult, I hope we never forget that we're on the same team.",
+            "I cannot promise that everything will always be perfect, but I can promise that I'll keep working on myself and my actions. I want to love you through actions, not just beautiful words. I want to understand you better, listen to you more, communicate properly, and become more mature whenever we face challenges. I want us to be partners who help each other grow, not people who make each other feel exhausted.",
+            "As we enter another month together, I hope we continue choosing each other, supporting each other's dreams, celebrating even the smallest achievements, and making more beautiful memories. Someday, when we look back at these nine months, I hope we'll be proud of how far we've come and how much we've grown.",
+            "And mahal, please remember that you are appreciated, valued, respected, and loved. You don't need to be perfect to deserve my love. You can have your bad days, feel tired, become quiet, or need time for yourself. I'll understand. I want to be someone you can feel safe with, someone you can talk to without fear of being judged.",
+            "Nine months down, and hopefully a lifetime of growing, learning, and loving together ahead of us.",
+            "Happy 9th Monthsary, asawa ko, mahal ko, my favorite person. Thank you for being part of my life. I'm proud of you, I'm grateful for you, and I'm excited for everything that the future holds for us.",
+            "I love you so much, mahal ko. Always remember, it's you whom I want to grow with, today and in all the days to come."
+        ]
     }
 };
+
+    /* ---------- Bouquets kept with the letters ---------- */
+    var LETTER_BOUQUETS = {
+        "2": {
+            url: 'https://digibouquet.net/create-bouquet?b=JTdCJTIyZiUyMiUzQSU1QiUyMm9yY2hpZCUyMiUyQyUyMmNhbWVsbGlhJTIyJTJDJTIyZGFpc3klMjIlMkMlMjJsb3R1cyUyMiUtQyUyMnR1bGlwJTIyJTJDJTIypGVvbnklMjIlMkMlMjJyb3NlJTIyJTJDJTIybGlseSUyMiU1RCUyQyUyMmSelection%202',
+            label: 'Open our 2nd monthsary bouquet'
+        },
+        "3": {
+            url: 'https://digibouquet.vercel.app/bouquet/e30cde7d-ed70-4474-a4a3-3d5a462ada76',
+            label: 'Open our 3rd monthsary bouquet'
+        },
+        "4": {
+            url: 'https://digibouquet.vercel.app/bouquet/50768206-3d81-4042-be0c-9d12b903f61b',
+            label: 'Open our 4th monthsary bouquet'
+        },
+        "5": {
+            url: 'https://digibouquet.vercel.app/bouquet/9f6d29f3-1b21-4f62-a6c8-6fce580cdc8c',
+            label: 'Open our 5th monthsary bouquet'
+        },
+        "6": {
+            url: 'https://digibouquet.app/b/bouquet-mtzr9z7v-0a3f8d',
+            label: 'Open our 6th monthsary bouquet'
+        },
+        "7": {
+            url: 'https://digibouquet.vercel.app/bouquet/2c47100a-8de1-42b2-ae8e-a2a2bb262220',
+            label: 'Open our 7th monthsary bouquet'
+        },
+        "8": {
+            url: 'https://digibouquet.vercel.app/bouquet/cdf5a2c3-5a06-423b-8fc3-65ddb48c83b3',
+            label: 'Open our 8th monthsary bouquet'
+        },
+        "9": {
+            replay: true,
+            label: 'Replay our 9th monthsary bouquet'
+        }
+    };
+
+    var LETTER_MONTHS = ['2', '3', '4', '5', '6', '7', '8', '9'];
 
     /* ---------- Palettes ---------- */
     var PALETTES = [
@@ -4156,6 +5483,12 @@
         currentPaletteIdx = ((idx % PALETTES.length) + PALETTES.length) % PALETTES.length;
         activePalette = PALETTES[currentPaletteIdx];
 
+        bouquetParticles.forEach(function (particle) {
+            particle.baseColor = particleBaseColor(particle);
+        });
+
+        buildBackgroundCache();
+
         paletteButtons.forEach(function (btn, i) {
             var isActive = i === currentPaletteIdx;
             btn.classList.toggle('is-active', isActive);
@@ -4382,30 +5715,154 @@
     }
 
     /* ---------- Letters ---------- */
-    var activeLetter = 8;
+    var activeLetter = '9';
+    var LETTER_SIGNOFF = ['Nagmamahal nang buong puso,', 'JL'];
 
     letterTabs.forEach(function (tab) {
         tab.id = 'letterTab' + tab.getAttribute('data-month');
     });
 
+    function makeBouquetCard(month) {
+        var bouquet = LETTER_BOUQUETS[month];
+        if (!bouquet) return null;
+
+        var el = document.createElement(bouquet.url ? 'a' : 'button');
+        el.className = 'letter-bouquet-link';
+
+        if (bouquet.url) {
+            el.href = bouquet.url;
+            el.target = '_blank';
+            el.rel = 'noopener';
+        } else {
+            el.type = 'button';
+            el.setAttribute('data-letter-bouquet', month);
+        }
+
+        var icon = document.createElement('span');
+        icon.className = 'letter-bouquet-icon';
+        icon.setAttribute('aria-hidden', 'true');
+        icon.textContent = '💐';
+
+        var text = document.createElement('span');
+        text.className = 'letter-bouquet-text';
+
+        var kicker = document.createElement('span');
+        kicker.className = 'letter-bouquet-kicker';
+        kicker.textContent = month === '9' ? 'this month' : 'kept from month ' + month;
+
+        var label = document.createElement('span');
+        label.className = 'letter-bouquet-label';
+        label.textContent = bouquet.label;
+
+        text.appendChild(kicker);
+        text.appendChild(label);
+
+        var arrow = document.createElement('span');
+        arrow.className = 'letter-bouquet-arrow';
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = bouquet.url ? '↗' : '↻';
+
+        el.appendChild(icon);
+        el.appendChild(text);
+        el.appendChild(arrow);
+        return el;
+    }
+
+    function makeBouquetInline(month) {
+        var bouquet = LETTER_BOUQUETS[month];
+        if (!bouquet) return null;
+
+        var el = document.createElement(bouquet.url ? 'a' : 'button');
+        el.className = 'letter-bouquet-inline';
+
+        if (bouquet.url) {
+            el.href = bouquet.url;
+            el.target = '_blank';
+            el.rel = 'noopener';
+        } else {
+            el.type = 'button';
+            el.setAttribute('data-letter-bouquet', month);
+        }
+
+        el.appendChild(document.createTextNode(bouquet.label + ' '));
+
+        var arrow = document.createElement('span');
+        arrow.setAttribute('aria-hidden', 'true');
+        arrow.textContent = bouquet.url ? '↗' : '↻';
+        el.appendChild(arrow);
+        return el;
+    }
+
+    function renderSignoff(lines) {
+        letterSignoff.textContent = '';
+        letterSignoff.appendChild(document.createTextNode(lines[0]));
+        letterSignoff.appendChild(document.createElement('br'));
+
+        var name = document.createElement('span');
+        name.textContent = lines[1];
+        letterSignoff.appendChild(name);
+    }
+
     function renderLetter(month) {
-        var letter = LETTERS[month];
-        if (!letter) return;
-        activeLetter = month;
+        var key = String(month);
+        var isAll = key === 'all';
+        var letter = LETTERS[key];
+        if (!isAll && !letter) return;
+        activeLetter = key;
 
-        letterMonth.textContent = letter.month + ' · ' + letter.date;
-        letterGreeting.textContent = letter.greeting;
-        letterSheet.setAttribute('aria-labelledby', 'letterTab' + month);
         letterCopy.textContent = '';
+        letterBouquet.textContent = '';
+        letterBouquet.hidden = true;
+        letterSheet.setAttribute('aria-labelledby', 'letterTab' + key);
 
-        letter.body.forEach(function (paragraph) {
-            var p = document.createElement('p');
-            p.textContent = paragraph;
-            letterCopy.appendChild(p);
-        });
+        if (isAll) {
+            letterMonth.textContent = 'all monthsaries · May 14 – December 14, 2026';
+            letterGreeting.textContent = 'Every letter, in one place.';
+
+            LETTER_MONTHS.forEach(function (m) {
+                var item = LETTERS[m];
+                if (!item) return;
+
+                var section = document.createElement('section');
+                section.className = 'letter-all-section';
+
+                var heading = document.createElement('p');
+                heading.className = 'letter-all-month';
+                heading.textContent = item.month + ' · ' + item.date;
+                section.appendChild(heading);
+
+                item.body.forEach(function (paragraph) {
+                    var p = document.createElement('p');
+                    p.textContent = paragraph;
+                    section.appendChild(p);
+                });
+
+                var inline = makeBouquetInline(m);
+                if (inline) section.appendChild(inline);
+
+                letterCopy.appendChild(section);
+            });
+        } else {
+            letterMonth.textContent = letter.month + ' · ' + letter.date;
+            letterGreeting.textContent = letter.greeting;
+
+            letter.body.forEach(function (paragraph) {
+                var p = document.createElement('p');
+                p.textContent = paragraph;
+                letterCopy.appendChild(p);
+            });
+
+            var bouquet = makeBouquetCard(key);
+            if (bouquet) {
+                letterBouquet.appendChild(bouquet);
+                letterBouquet.hidden = false;
+            }
+        }
+
+        renderSignoff(!isAll && letter.signoff ? letter.signoff : LETTER_SIGNOFF);
 
         letterTabs.forEach(function (tab) {
-            var isActive = Number(tab.getAttribute('data-month')) === month;
+            var isActive = tab.getAttribute('data-month') === key;
             tab.setAttribute('aria-selected', isActive ? 'true' : 'false');
             tab.tabIndex = isActive ? 0 : -1;
 
@@ -4424,7 +5881,8 @@
     }
 
     function openLetters(month) {
-        if (typeof month === 'number' && LETTERS[month]) activeLetter = month;
+        var key = month === undefined || month === null ? '' : String(month);
+        if (key === 'all' || LETTERS[key]) activeLetter = key;
         lastFocused = document.activeElement;
         renderLetter(activeLetter);
         lettersLayer.classList.add('is-open');
@@ -4457,6 +5915,7 @@
             return tab.getAttribute('data-more-tab') === name;
         });
         if (!exists) return;
+        if (name !== 'reel') reelDetach();
         activeMore = name;
 
         moreTabs.forEach(function (tab) {
@@ -4488,6 +5947,7 @@
     }
 
     function closeMore() {
+        reelDetach();
         moreLayer.classList.remove('is-open');
         page.inert = false;
         if (lastFocused && typeof lastFocused.focus === 'function') {
@@ -4541,6 +6001,14 @@
 
     function playMusic() {
         window.clearTimeout(musicPauseTimer);
+        if (!bgm.paused) return;
+
+        if (reelMusic && !reelMusic.paused) {
+            reelMusicWanted = false;
+            reelStopMusic(false);
+            reelSetMusicUI();
+        }
+
         try {
             bgm.volume = 0;
             var promise = bgm.play();
@@ -4568,6 +6036,7 @@
 
     function toggleMusic() {
         window.clearTimeout(musicPauseTimer);
+        reelBgmWasPlaying = false;
         if (!bgm.paused) {
             musicOn = false;
             setMusicUI();
@@ -4576,6 +6045,445 @@
         } else {
             playMusic();
         }
+    }
+
+    /* ---------- Memory reel ---------- */
+    var reelState = 'idle';
+    var reelInsertTimer = null;
+    var reelCountTimer = null;
+    var reelMusicTimer = null;
+    var reelMusicFade = 0;
+    var reelBgmWasPlaying = false;
+    var reelMusicWanted = true;
+
+    function reelFormatTime(seconds) {
+        var total = Math.max(0, Math.floor(seconds || 0));
+        var mins = Math.floor(total / 60);
+        var secs = total % 60;
+        return (mins < 10 ? '0' : '') + mins + ':' + (secs < 10 ? '0' : '') + secs;
+    }
+
+    function reelSetMusicUI() {
+        if (!reelMusicBtn) return;
+        reelMusicBtn.setAttribute('aria-pressed', reelMusicWanted ? 'true' : 'false');
+        reelMusicBtn.title = reelMusicWanted ? 'Mute Project Romeo music' : 'Play Project Romeo music';
+        reelMusicBtn.setAttribute('aria-label', reelMusicWanted ? 'Mute Project Romeo music' : 'Play Project Romeo music');
+    }
+
+    function reelSetState(name) {
+        reelState = name;
+        var isIdle = name === 'idle';
+        var isInserting = name === 'inserting';
+        var isCountdown = name === 'countdown';
+        var isPlaying = name === 'playing';
+        var isPaused = name === 'paused';
+        var isNote = name === 'note';
+
+        reelOff.hidden = !(isIdle || isInserting);
+        reelCount.hidden = !isCountdown;
+        reelPlay.hidden = !(isPlaying || isPaused);
+        reelNote.hidden = !isNote;
+        reelLoad.hidden = !isIdle;
+
+        reelScreen.classList.toggle('is-note', isNote);
+        reelLed.classList.toggle('is-on', !isIdle);
+        reelCassette.classList.toggle('is-inserting', !isIdle);
+        reelCassette.tabIndex = isIdle ? 0 : -1;
+
+        if (isIdle) {
+            reelCassette.removeAttribute('aria-hidden');
+        } else {
+            reelCassette.setAttribute('aria-hidden', 'true');
+        }
+
+        reelBigPlay.hidden = !isPaused;
+        if (isPaused) {
+            reelStatus.textContent = '❚❚ PAUSE';
+        } else if (isPlaying) {
+            reelStatus.textContent = '▶ PLAY';
+        }
+    }
+
+    function reelFadeMusicTo(target, duration) {
+        window.cancelAnimationFrame(reelMusicFade);
+        var from = reelMusic.volume;
+        var start = performance.now();
+
+        function step(now) {
+            var p = Math.min(1, (now - start) / Math.max(1, duration));
+            reelMusic.volume = Math.max(0, Math.min(1, from + (target - from) * p));
+            if (p < 1) reelMusicFade = window.requestAnimationFrame(step);
+        }
+
+        reelMusicFade = window.requestAnimationFrame(step);
+    }
+
+    function reelStopMusic(fade) {
+        window.clearTimeout(reelMusicTimer);
+        window.cancelAnimationFrame(reelMusicFade);
+        if (!reelMusic) return;
+        if (fade && !reelMusic.paused) {
+            reelFadeMusicTo(0, 380);
+            reelMusicTimer = window.setTimeout(function () {
+                reelMusic.pause();
+            }, 420);
+        } else {
+            reelMusic.pause();
+        }
+    }
+
+    function reelPauseBgm() {
+        if (!bgm.paused) {
+            reelBgmWasPlaying = true;
+            musicOn = false;
+            setMusicUI();
+            bgm.pause();
+        }
+    }
+
+    function reelRestoreBgm() {
+        if (!reelBgmWasPlaying) return;
+        reelBgmWasPlaying = false;
+        if (bgm.paused) playMusic();
+    }
+
+    function reelStartMusic() {
+        if (!reelMusicWanted) return;
+        reelPauseBgm();
+        window.clearTimeout(reelMusicTimer);
+
+        if (!reelMusic.paused) {
+            reelFadeMusicTo(0.55, 500);
+            return;
+        }
+
+        try {
+            reelMusic.volume = 0;
+            var promise = reelMusic.play();
+            if (promise && typeof promise.then === 'function') {
+                promise.then(function () {
+                    reelFadeMusicTo(0.55, 900);
+                }).catch(function () {
+                    reelMusicWanted = false;
+                    reelSetMusicUI();
+                    reelHint.textContent = 'Tap the music note to start Project Romeo.';
+                });
+            } else {
+                reelFadeMusicTo(0.55, 900);
+            }
+        } catch (err) {
+            reelMusicWanted = false;
+            reelSetMusicUI();
+            reelHint.textContent = 'Tap the music note to start Project Romeo.';
+        }
+    }
+
+    function reelBeginCountdown() {
+        reelSetState('countdown');
+        reelNumber.textContent = '3';
+        reelHint.textContent = 'Rolling in 3 · 2 · 1…';
+        reelPauseBtn.focus({ preventScroll: true });
+
+        var count = 3;
+        window.clearInterval(reelCountTimer);
+        reelCountTimer = window.setInterval(function () {
+            count -= 1;
+            if (count > 0) {
+                reelNumber.textContent = String(count);
+            } else {
+                window.clearInterval(reelCountTimer);
+                reelCountTimer = null;
+                reelStartPlayback();
+            }
+        }, 900);
+    }
+
+    function reelStart() {
+        if (reelState === 'note') {
+            reelReplay();
+            return;
+        }
+        if (reelState !== 'idle') return;
+
+        reelPauseBgm();
+        reelStartMusic();
+        reelSetState('inserting');
+        reelHint.textContent = 'Loading the tape…';
+        reelPauseBtn.focus({ preventScroll: true });
+
+        window.clearTimeout(reelInsertTimer);
+        reelInsertTimer = window.setTimeout(function () {
+            reelInsertTimer = null;
+            reelBeginCountdown();
+        }, 650);
+    }
+
+    function reelStartPlayback() {
+        reelSetState('playing');
+        reelHint.textContent = 'Playing our little tape · this one is all ours.';
+        reelUpdateTime();
+
+        try {
+            reelVideo.currentTime = 0;
+        } catch (err) {}
+
+        var promise = reelVideo.play();
+        if (promise && typeof promise.catch === 'function') {
+            promise.catch(function () {
+                reelSetState('paused');
+                reelHint.textContent = 'Tap play to start the tape.';
+            });
+        }
+
+        reelPauseBtn.focus({ preventScroll: true });
+        if (reelMusicWanted) reelStartMusic();
+    }
+
+    function reelPause() {
+        if (reelState !== 'playing') return;
+        reelSetState('paused');
+        reelVideo.pause();
+        reelStopMusic(false);
+        reelHint.textContent = 'Paused · the tape will wait for you.';
+    }
+
+    function reelResume() {
+        if (reelState === 'paused') {
+            reelSetState('playing');
+            reelVideo.play().catch(function () {});
+            reelStartMusic();
+            reelHint.textContent = 'Playing our little tape · this one is all ours.';
+        } else if (reelState === 'idle') {
+            reelStart();
+        } else if (reelState === 'note') {
+            reelReplay();
+        }
+    }
+
+    function reelRestart() {
+        if (reelState === 'idle') {
+            reelStart();
+            return;
+        }
+        if (reelState === 'note') {
+            reelReplay();
+            return;
+        }
+        if (reelState !== 'playing' && reelState !== 'paused') return;
+
+        try {
+            reelVideo.currentTime = 0;
+        } catch (err) {}
+
+        reelSetState('playing');
+        reelVideo.play().catch(function () {});
+        reelStartMusic();
+        reelHint.textContent = 'Rewound to the beginning.';
+        reelUpdateTime();
+    }
+
+    function reelForward() {
+        if (reelState === 'idle') {
+            reelStart();
+            return;
+        }
+        if (reelState === 'note') {
+            reelReplay();
+            return;
+        }
+        if (reelState !== 'playing' && reelState !== 'paused') return;
+
+        var duration = reelVideo.duration || 11;
+        if (duration - reelVideo.currentTime > 4) {
+            reelVideo.currentTime = Math.min(duration - 0.2, reelVideo.currentTime + 5);
+            reelHint.textContent = 'Skipping ahead · the good part is still us.';
+        } else {
+            reelShowNote();
+        }
+    }
+
+    function reelShowNote() {
+        window.clearInterval(reelCountTimer);
+        reelCountTimer = null;
+        reelVideo.pause();
+        reelSetState('note');
+        reelStopMusic(true);
+        reelHint.textContent = 'A note from the sleeve.';
+        reelAgain.focus({ preventScroll: true });
+    }
+
+    function reelReplay() {
+        window.clearTimeout(reelInsertTimer);
+        window.clearInterval(reelCountTimer);
+        reelInsertTimer = null;
+        reelCountTimer = null;
+
+        reelVideo.pause();
+        try {
+            reelVideo.currentTime = 0;
+        } catch (err) {}
+
+        reelStartMusic();
+        reelBeginCountdown();
+    }
+
+    function reelEjectTape() {
+        if (reelState === 'idle' || reelState === 'inserting') {
+            reelHint.textContent = 'The tape is still waiting to be inserted.';
+            return;
+        }
+        if (reelState === 'countdown') {
+            reelDetach();
+            reelHint.textContent = 'Tape ejected. It will be here when you come back.';
+            return;
+        }
+        if (reelState === 'playing' || reelState === 'paused') {
+            reelShowNote();
+            return;
+        }
+        if (reelState === 'note') {
+            reelDetach();
+            reelHint.textContent = 'Tape ejected. It will be here when you come back.';
+        }
+    }
+
+    function reelToggleMusic() {
+        reelMusicWanted = !reelMusicWanted;
+        reelSetMusicUI();
+
+        if (reelMusicWanted) {
+            if (reelState === 'inserting' || reelState === 'countdown' || reelState === 'playing') {
+                reelStartMusic();
+            }
+            reelHint.textContent = 'Project Romeo music on.';
+        } else {
+            reelStopMusic(true);
+            reelHint.textContent = 'Project Romeo music muted.';
+        }
+    }
+
+    function reelToggleFullscreen() {
+        if (!document.fullscreenElement) {
+            if (reelConsole.requestFullscreen) {
+                reelConsole.requestFullscreen().catch(function () {
+                    showToast('Full screen is not available here');
+                });
+            } else {
+                showToast('Full screen is not available here');
+            }
+        } else if (document.exitFullscreen) {
+            document.exitFullscreen();
+        }
+    }
+
+    function reelUpdateTime() {
+        if (!reelVideo) return;
+        var duration = reelVideo.duration;
+        if (!isFinite(duration) || duration <= 0) {
+            reelTimecode.textContent = reelFormatTime(reelVideo.currentTime);
+        } else {
+            reelTimecode.textContent = reelFormatTime(reelVideo.currentTime) + ' / ' + reelFormatTime(duration);
+        }
+    }
+
+    function reelDetach() {
+        window.clearTimeout(reelInsertTimer);
+        window.clearInterval(reelCountTimer);
+        reelInsertTimer = null;
+        reelCountTimer = null;
+
+        if (!reelVideo.paused) reelVideo.pause();
+        try {
+            reelVideo.currentTime = 0;
+        } catch (err) {}
+
+        reelStopMusic(false);
+        reelSetState('idle');
+        reelNumber.textContent = '3';
+        reelStatus.textContent = '▶ PLAY';
+        reelTimecode.textContent = '00:00 / 00:11';
+        reelHint.textContent = 'The tape is ready when you are.';
+        reelRestoreBgm();
+    }
+
+    function wireReel() {
+        reelSetMusicUI();
+        reelSetState('idle');
+        reelUpdateTime();
+
+        if (!reelConsole.requestFullscreen) {
+            reelFs.hidden = true;
+        }
+
+        openReelBtn.addEventListener('click', function () {
+            openMore('reel');
+        });
+
+        reelLoad.addEventListener('click', reelStart);
+        reelCassette.addEventListener('click', reelStart);
+        reelCassette.addEventListener('keydown', function (e) {
+            if (e.key === 'Enter' || e.key === ' ') {
+                e.preventDefault();
+                reelStart();
+            }
+        });
+
+        reelPlayBtn.addEventListener('click', function () {
+            if (reelState === 'idle') reelStart();
+            else if (reelState === 'paused') reelResume();
+            else if (reelState === 'note') reelReplay();
+        });
+
+        reelPauseBtn.addEventListener('click', reelPause);
+        reelRew.addEventListener('click', reelRestart);
+        reelFwd.addEventListener('click', reelForward);
+        reelEject.addEventListener('click', reelEjectTape);
+        reelMusicBtn.addEventListener('click', reelToggleMusic);
+        reelFs.addEventListener('click', reelToggleFullscreen);
+        reelBigPlay.addEventListener('click', reelResume);
+        reelAgain.addEventListener('click', reelReplay);
+
+        reelVideo.addEventListener('click', function () {
+            if (reelState === 'playing') reelPause();
+            else if (reelState === 'paused') reelResume();
+        });
+
+        reelVideo.addEventListener('loadedmetadata', reelUpdateTime);
+        reelVideo.addEventListener('timeupdate', reelUpdateTime);
+        reelVideo.addEventListener('ended', reelShowNote);
+
+        reelVideo.addEventListener('play', function () {
+            if (reelState === 'paused') {
+                reelSetState('playing');
+                reelStartMusic();
+                reelHint.textContent = 'Playing our little tape · this one is all ours.';
+            }
+        });
+
+        reelVideo.addEventListener('pause', function () {
+            if (reelState === 'playing') {
+                reelSetState('paused');
+                reelStopMusic(false);
+                reelHint.textContent = 'Paused · the tape will wait for you.';
+            }
+        });
+
+        reelVideo.addEventListener('error', function () {
+            if (reelState === 'playing' || reelState === 'paused' || reelState === 'countdown') {
+                reelHint.textContent = 'The tape could not load — the memory is still ours.';
+                reelShowNote();
+            }
+        });
+
+        document.addEventListener('fullscreenchange', function () {
+            var isFull = document.fullscreenElement === reelConsole;
+            reelFs.setAttribute('aria-label', isFull ? 'Exit full screen' : 'Play the reel in full screen');
+            reelFs.title = isFull ? 'Exit full screen' : 'Full screen';
+        });
+
+        document.addEventListener('visibilitychange', function () {
+            if (document.hidden && reelState === 'playing') reelPause();
+        });
     }
 
     /* ---------- Effects ---------- */
@@ -4628,7 +6536,15 @@
         });
         lettersClose.addEventListener('click', closeLetters);
         lettersLayer.addEventListener('click', function (e) {
-            if (e.target === lettersLayer) closeLetters();
+            if (e.target === lettersLayer) {
+                closeLetters();
+                return;
+            }
+            var bouquetBtn = e.target.closest('[data-letter-bouquet]');
+            if (bouquetBtn && lettersLayer.contains(bouquetBtn)) {
+                closeLetters();
+                rebloom();
+            }
         });
 
         moreBtn.addEventListener('click', function () {
@@ -4662,26 +6578,28 @@
         Array.prototype.forEach.call(document.querySelectorAll('[data-letter-month]'), function (link) {
             link.addEventListener('click', function () {
                 closeTimeline();
-                openLetters(Number(link.getAttribute('data-letter-month')));
+                openLetters(link.getAttribute('data-letter-month'));
             });
         });
 
         letterTabs.forEach(function (tab) {
             tab.addEventListener('click', function () {
-                renderLetter(Number(tab.getAttribute('data-month')));
+                renderLetter(tab.getAttribute('data-month'));
             });
         });
 
         letterTabsEl.addEventListener('keydown', function (e) {
-            if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight') return;
+            if (e.key !== 'ArrowLeft' && e.key !== 'ArrowRight' && e.key !== 'Home' && e.key !== 'End') return;
             var current = letterTabs.indexOf(document.activeElement);
             if (current < 0) return;
             e.preventDefault();
-            var next = e.key === 'ArrowRight'
-                ? (current + 1) % letterTabs.length
-                : (current - 1 + letterTabs.length) % letterTabs.length;
+            var next;
+            if (e.key === 'Home') next = 0;
+            else if (e.key === 'End') next = letterTabs.length - 1;
+            else if (e.key === 'ArrowRight') next = (current + 1) % letterTabs.length;
+            else next = (current - 1 + letterTabs.length) % letterTabs.length;
             letterTabs[next].focus();
-            renderLetter(Number(letterTabs[next].getAttribute('data-month')));
+            renderLetter(letterTabs[next].getAttribute('data-month'));
         });
 
         musicBtn.addEventListener('click', toggleMusic);
@@ -4717,6 +6635,7 @@
             else if (moreLayer.classList.contains('is-open')) openLayer = moreLayer;
             else if (introLayer.classList.contains('is-open')) openLayer = introLayer;
             if (!openLayer) return;
+            if (e.key === 'Escape' && document.fullscreenElement) return;
 
             if (e.key === 'Escape') {
                 e.preventDefault();
@@ -4740,6 +6659,8 @@
                 enterBtn.focus({ preventScroll: true });
             }
         }, 380);
+
+        wireReel();
     }
 
     /* ---------- Pointer controls ---------- */
@@ -4818,6 +6739,7 @@
         ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
 
         measureView();
+        buildBackgroundCache();
     }
 
     function measureView() {
@@ -4850,8 +6772,25 @@
     }
 
     /* ---------- The 3D bouquet ---------- */
+    function particleBaseColor(particle) {
+        var rgb;
+        if (particle.category === 'tulip') {
+            rgb = activePalette.tulipPrimary[particle.colorVariant % activePalette.tulipPrimary.length];
+        } else if (particle.category === 'babysBreath') {
+            rgb = activePalette.babysBreath[particle.colorVariant % activePalette.babysBreath.length];
+        } else if (particle.category === 'stem') {
+            rgb = activePalette.stems[particle.colorVariant % activePalette.stems.length];
+        } else if (particle.category === 'wrap') {
+            rgb = activePalette.wrap[particle.colorVariant % activePalette.wrap.length];
+        } else {
+            rgb = activePalette.ribbon[particle.colorVariant % activePalette.ribbon.length];
+        }
+        return 'rgb(' + rgb[0] + ', ' + rgb[1] + ', ' + rgb[2] + ')';
+    }
+
     function buildBouquet() {
         bouquetParticles = [];
+        var seenParticles = Object.create(null);
 
         function addParticle(x, y, z, category, colorVariant, size, charIndex, phaseOffset) {
             var gridSnap = 2.2;
@@ -4859,7 +6798,13 @@
             var gy = Math.round(y / gridSnap) * gridSnap;
             var gz = Math.round(z / gridSnap) * gridSnap;
 
-            bouquetParticles.push({
+            /* Many tessellated petals share the same snapped cell. Drawing the
+               same dot twice adds nothing but cost. */
+            var key = gx + ':' + gy + ':' + gz + ':' + category;
+            if (seenParticles[key]) return;
+            seenParticles[key] = true;
+
+            var particle = {
                 ox: gx,
                 oy: gy,
                 oz: gz,
@@ -4870,7 +6815,12 @@
                 phase: phaseOffset || Math.random() * Math.PI * 2,
                 twinkleSpeed: 1.5 + Math.random() * 2.5,
                 bloomDelay: Math.max(0, Math.min(0.65, (160 - gy) / 360)) * 0.55 + Math.random() * 0.15
-            });
+            };
+            particle.baseColor = particleBaseColor(particle);
+            particle.baseAlpha = category === 'wrap' ? 0.46 :
+                category === 'stem' ? 0.68 :
+                category === 'babysBreath' ? 0.94 : 0.86;
+            bouquetParticles.push(particle);
         }
 
         /* 1. Layered tulips */
@@ -4892,8 +6842,8 @@
 
         tulipSpecs.forEach(function (tulip, tIdx) {
             var petalCount = 6;
-            var uSteps = isSmallScreen ? 8 : 9;
-            var vSteps = isSmallScreen ? 10 : 11;
+            var uSteps = isSmallScreen ? 6 : 7;
+            var vSteps = isSmallScreen ? 7 : 8;
 
             for (var p = 0; p < petalCount; p++) {
                 var isInner = p < 3;
@@ -4949,7 +6899,7 @@
             /* 2. Stems */
             var stemStart = { x: tulip.x, y: tulip.y + 4, z: tulip.z };
             var stemEnd = { x: tulip.x * 0.14, y: 125, z: tulip.z * 0.14 };
-            var stemSteps = isSmallScreen ? 22 : 26;
+            var stemSteps = isSmallScreen ? 16 : 20;
 
             for (var s = 0; s <= stemSteps; s++) {
                 var t = s / stemSteps;
@@ -5049,7 +6999,7 @@
         var coneTopY = -22;
         var coneBottomY = 175;
         var coneHeight = coneBottomY - coneTopY;
-        var coneRows = isSmallScreen ? 28 : 34;
+        var coneRows = isSmallScreen ? 22 : 26;
 
         for (var r = 0; r <= coneRows; r++) {
             var ct = r / coneRows;
@@ -5088,7 +7038,7 @@
 
         for (var bandRow = -2; bandRow <= 2; bandRow++) {
             var yOff = bowY + bandRow * 2.2;
-            var bandCols = 48;
+            var bandCols = 36;
             for (var bc = 0; bc < bandCols; bc++) {
                 var bang = (bc / bandCols) * Math.PI * 2;
                 addParticle(
@@ -5113,8 +7063,8 @@
         }
 
         [-1, 1].forEach(function (side) {
-            for (var u = 0; u <= 20; u++) {
-                var a = (u / 20) * Math.PI * 2;
+            for (var u = 0; u <= 14; u++) {
+                var a = (u / 14) * Math.PI * 2;
                 var loopX = side * (6 + Math.abs(Math.sin(a * 0.5)) * 28);
                 var loopY = bowY + Math.sin(a) * 12;
                 var loopZ = frontZ + Math.sin(a * 0.5) * 6;
@@ -5133,8 +7083,8 @@
                 }
             }
 
-            for (var tt = 0; tt <= 16; tt++) {
-                var pp = tt / 16;
+            for (var tt = 0; tt <= 12; tt++) {
+                var pp = tt / 12;
                 var tailX = side * (5 + pp * 24 + Math.sin(pp * 4) * 3);
                 var tailY = bowY + 4 + pp * 44;
                 var tailZ = frontZ + 2 + Math.sin(pp * 3) * 3;
@@ -5209,8 +7159,83 @@
 
     /* ---------- Main loop ---------- */
     var lastFrameTime = performance.now();
+    var lastRenderTime = 0;
+    var projectedPool = [];
+    var projectedList = [];
+    var backgroundCache = document.createElement('canvas');
+    var backgroundCacheCtx = backgroundCache.getContext('2d');
+
+    function buildBackgroundCache() {
+        if (!width || !height || !nebulaClouds.length) return;
+        var cacheWidth = Math.max(1, Math.floor(width * dpr));
+        var cacheHeight = Math.max(1, Math.floor(height * dpr));
+        if (backgroundCache.width !== cacheWidth) backgroundCache.width = cacheWidth;
+        if (backgroundCache.height !== cacheHeight) backgroundCache.height = cacheHeight;
+
+        var bctx = backgroundCacheCtx;
+        bctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+        bctx.globalCompositeOperation = 'source-over';
+        bctx.fillStyle = '#05050e';
+        bctx.fillRect(0, 0, width, height);
+
+        var centerX = view.centerX;
+        var centerY = view.centerY;
+        var baseScale = Math.max(0.28, view.baseScale);
+        var minDim = Math.min(width, height);
+
+        bctx.save();
+        bctx.globalCompositeOperation = 'screen';
+
+        var auraRadius = minDim * 0.58;
+        var coreGlow = bctx.createRadialGradient(
+            centerX, centerY - 20 * baseScale, 10,
+            centerX, centerY - 20 * baseScale, auraRadius
+        );
+        coreGlow.addColorStop(0, activePalette.nebula1);
+        coreGlow.addColorStop(0.55, activePalette.nebula2);
+        coreGlow.addColorStop(1, 'rgba(5, 5, 14, 0)');
+        bctx.fillStyle = coreGlow;
+        bctx.fillRect(0, 0, width, height);
+
+        nebulaClouds.forEach(function (cloud) {
+            var ang = cloud.angle;
+            var cx = centerX + Math.cos(ang) * minDim * cloud.distRatio;
+            var cy = centerY + Math.sin(ang) * minDim * cloud.distRatio * 0.7;
+            var rad = minDim * cloud.radiusRatio;
+
+            var grad = bctx.createRadialGradient(cx, cy, 0, cx, cy, rad);
+            var colorStr = cloud.type === 0 ? activePalette.nebula1 :
+                cloud.type === 1 ? activePalette.nebula2 : activePalette.nebula3;
+            grad.addColorStop(0, colorStr);
+            grad.addColorStop(1, 'rgba(5, 5, 14, 0)');
+            bctx.fillStyle = grad;
+            bctx.beginPath();
+            bctx.arc(cx, cy, rad, 0, Math.PI * 2);
+            bctx.fill();
+        });
+        bctx.restore();
+    }
+
+    function sceneCovered() {
+        return document.hidden ||
+            lettersLayer.classList.contains('is-open') ||
+            timelineLayer.classList.contains('is-open') ||
+            moreLayer.classList.contains('is-open');
+    }
 
     function animate(now) {
+        if (sceneCovered()) {
+            lastFrameTime = now;
+            requestAnimationFrame(animate);
+            return;
+        }
+
+        if (now - lastRenderTime < 30) {
+            requestAnimationFrame(animate);
+            return;
+        }
+        lastRenderTime = now;
+
         var dt = Math.min((now - lastFrameTime) / 1000, 0.05);
         lastFrameTime = now;
         time += dt;
@@ -5231,46 +7256,12 @@
         rotX += (targetRotX - rotX) * 0.1;
         zoom += (targetZoom - zoom) * 0.12;
 
-        ctx.fillStyle = '#05050e';
-        ctx.fillRect(0, 0, width, height);
+        ctx.drawImage(backgroundCache, 0, 0, width, height);
 
         var centerX = view.centerX;
         var centerY = view.centerY;
         var baseScale = Math.max(0.28, view.baseScale * zoom);
         var minDim = Math.min(width, height);
-
-        /* Background aura & nebula */
-        ctx.save();
-        ctx.globalCompositeOperation = 'screen';
-
-        var auraRadius = minDim * 0.58;
-        var coreGlow = ctx.createRadialGradient(
-            centerX, centerY - 20 * baseScale, 10,
-            centerX, centerY - 20 * baseScale, auraRadius
-        );
-        coreGlow.addColorStop(0, activePalette.nebula1);
-        coreGlow.addColorStop(0.55, activePalette.nebula2);
-        coreGlow.addColorStop(1, 'rgba(5, 5, 14, 0)');
-        ctx.fillStyle = coreGlow;
-        ctx.fillRect(0, 0, width, height);
-
-        nebulaClouds.forEach(function (cloud) {
-            var ang = cloud.angle + time * cloud.speed;
-            var cx = centerX + Math.cos(ang) * minDim * cloud.distRatio;
-            var cy = centerY + Math.sin(ang) * minDim * cloud.distRatio * 0.7;
-            var rad = minDim * cloud.radiusRatio;
-
-            var grad = ctx.createRadialGradient(cx, cy, 0, cx, cy, rad);
-            var colorStr = cloud.type === 0 ? activePalette.nebula1 :
-                cloud.type === 1 ? activePalette.nebula2 : activePalette.nebula3;
-            grad.addColorStop(0, colorStr);
-            grad.addColorStop(1, 'rgba(5, 5, 14, 0)');
-            ctx.fillStyle = grad;
-            ctx.beginPath();
-            ctx.arc(cx, cy, rad, 0, Math.PI * 2);
-            ctx.fill();
-        });
-        ctx.restore();
 
         /* Twinkling stars */
         galaxyStars.forEach(function (star) {
@@ -5280,9 +7271,8 @@
 
             ctx.globalAlpha = twinkle * 0.85;
             ctx.fillStyle = star.color;
-            ctx.beginPath();
-            ctx.arc(sx, sy, star.size, 0, Math.PI * 2);
-            ctx.fill();
+            var starSize = star.size * 1.6;
+            ctx.fillRect(sx - starSize * 0.5, sy - starSize * 0.5, starSize, starSize);
 
             if (star.hasCrossFlare && twinkle > 0.78) {
                 ctx.strokeStyle = star.color;
@@ -5305,7 +7295,8 @@
         var sinX = Math.sin(rotX);
         var fov = 560;
         var floatY = Math.sin(time * 1.4) * 5.5;
-        var projectedList = [];
+        projectedList.length = 0;
+        var projectedCount = 0;
 
         for (var i = 0; i < bouquetParticles.length; i++) {
             var p = bouquetParticles[i];
@@ -5333,16 +7324,20 @@
             var distToWave = Math.abs((-p.oy) - pulseWave);
             var waveBoost = distToWave < 36 ? (1 - distToWave / 36) : 0;
 
-            projectedList.push({
-                type: 'bouquet',
-                p: p,
-                screenX: centerX + x1 * perspective * baseScale,
-                screenY: centerY + y2 * perspective * baseScale,
-                z: z2,
-                perspective: perspective,
-                easeBloom: easeBloom,
-                waveBoost: waveBoost
-            });
+            var slot = projectedPool[projectedCount];
+            if (!slot) {
+                slot = {};
+                projectedPool[projectedCount] = slot;
+            }
+            slot.type = 'bouquet';
+            slot.p = p;
+            slot.screenX = centerX + x1 * perspective * baseScale;
+            slot.screenY = centerY + y2 * perspective * baseScale;
+            slot.z = z2;
+            slot.perspective = perspective;
+            slot.easeBloom = easeBloom;
+            slot.waveBoost = waveBoost;
+            projectedList[projectedCount++] = slot;
         }
 
         for (var j = 0; j < floatingStardust.length; j++) {
@@ -5360,16 +7355,21 @@
             var dPerspective = fov / (fov + dz2);
             if (dPerspective <= 0.1) continue;
 
-            projectedList.push({
-                type: 'stardust',
-                d: d,
-                screenX: centerX + dx1 * dPerspective * baseScale,
-                screenY: centerY + dy2 * dPerspective * baseScale,
-                z: dz2,
-                perspective: dPerspective
-            });
+            var dustSlot = projectedPool[projectedCount];
+            if (!dustSlot) {
+                dustSlot = {};
+                projectedPool[projectedCount] = dustSlot;
+            }
+            dustSlot.type = 'stardust';
+            dustSlot.d = d;
+            dustSlot.screenX = centerX + dx1 * dPerspective * baseScale;
+            dustSlot.screenY = centerY + dy2 * dPerspective * baseScale;
+            dustSlot.z = dz2;
+            dustSlot.perspective = dPerspective;
+            projectedList[projectedCount++] = dustSlot;
         }
 
+        projectedList.length = projectedCount;
         projectedList.sort(function (a, b) { return b.z - a.z; });
 
         ctx.save();
@@ -5386,9 +7386,8 @@
             if (item.type === 'stardust') {
                 var stardust = item.d;
                 var dustAlpha = (0.3 + 0.5 * Math.sin(time * 2 + stardust.phase)) * Math.min(1, item.perspective);
-                ctx.fillStyle = stardust.isPurple
-                    ? 'rgba(192, 132, 252, ' + dustAlpha.toFixed(2) + ')'
-                    : 'rgba(96, 165, 250, ' + dustAlpha.toFixed(2) + ')';
+                ctx.globalAlpha = dustAlpha;
+                ctx.fillStyle = stardust.isPurple ? 'rgb(192, 132, 252)' : 'rgb(96, 165, 250)';
                 var dustRadius = stardust.size * item.perspective * Math.max(0.8, baseScale * 0.75);
                 ctx.beginPath();
                 ctx.arc(item.screenX, item.screenY, dustRadius, 0, Math.PI * 2);
@@ -5397,51 +7396,29 @@
             }
 
             var particle = item.p;
-            var rgb;
-            if (particle.category === 'tulip') {
-                rgb = activePalette.tulipPrimary[particle.colorVariant % activePalette.tulipPrimary.length];
-            } else if (particle.category === 'babysBreath') {
-                rgb = activePalette.babysBreath[particle.colorVariant % activePalette.babysBreath.length];
-            } else if (particle.category === 'stem') {
-                rgb = activePalette.stems[particle.colorVariant % activePalette.stems.length];
-            } else if (particle.category === 'wrap') {
-                rgb = activePalette.wrap[particle.colorVariant % activePalette.wrap.length];
-            } else {
-                rgb = activePalette.ribbon[particle.colorVariant % activePalette.ribbon.length];
-            }
-
             var depthShade = Math.max(0.32, Math.min(1.25, (230 - item.z) / 260));
             var shimmer = 0.82 + 0.18 * Math.sin(time * particle.twinkleSpeed + particle.phase);
-            var boost = item.waveBoost * 75;
 
-            var rCol = Math.min(255, Math.round(rgb[0] * depthShade * shimmer + boost));
-            var gCol = Math.min(255, Math.round(rgb[1] * depthShade * shimmer + boost));
-            var bCol = Math.min(255, Math.round(rgb[2] * depthShade * shimmer + boost * 1.1));
-
-            var baseAlpha = 0.86;
-            if (particle.category === 'wrap') baseAlpha = 0.46;
-            else if (particle.category === 'stem') baseAlpha = 0.68;
-            else if (particle.category === 'babysBreath') baseAlpha = 0.94;
-
-            var alpha = Math.min(1, baseAlpha * item.easeBloom * (0.65 + 0.35 * depthShade) + item.waveBoost * 0.35);
+            var alpha = Math.min(1, particle.baseAlpha * item.easeBloom * (0.65 + 0.35 * depthShade) * shimmer + item.waveBoost * 0.35);
             var particleRadius = particle.baseSize * item.perspective * Math.max(0.72, baseScale * 0.78) * (1 + item.waveBoost * 0.35);
 
-            ctx.fillStyle = 'rgba(' + rCol + ', ' + gCol + ', ' + bCol + ', ' + alpha.toFixed(3) + ')';
+            ctx.globalAlpha = alpha;
+            ctx.fillStyle = particle.baseColor;
 
             if (renderMode === 'ascii') {
                 var fontSize = Math.max(6, Math.round(particleRadius * 4.4));
                 ctx.font = '600 ' + fontSize + 'px "JetBrains Mono", monospace';
                 ctx.fillText(particle.char, item.screenX, item.screenY);
             } else {
-                if ((particle.category === 'babysBreath' || particle.colorVariant === 3 || item.waveBoost > 0.2) && depthShade > 0.85) {
-                    ctx.fillStyle = 'rgba(' + rCol + ', ' + gCol + ', ' + bCol + ', ' + (alpha * 0.24).toFixed(3) + ')';
+                if (((particle.category === 'babysBreath' && particle.colorVariant === 0) || item.waveBoost > 0.2) && depthShade > 0.85) {
+                    ctx.globalAlpha = alpha * 0.24;
                     ctx.beginPath();
                     ctx.arc(item.screenX, item.screenY, particleRadius * 2.3, 0, Math.PI * 2);
                     ctx.fill();
-                    ctx.fillStyle = 'rgba(' + rCol + ', ' + gCol + ', ' + bCol + ', ' + alpha.toFixed(3) + ')';
+                    ctx.globalAlpha = alpha;
                 }
 
-                var dotSize = particleRadius * 1.75;
+                var dotSize = particleRadius * 2.0;
                 ctx.fillRect(item.screenX - dotSize * 0.5, item.screenY - dotSize * 0.5, dotSize, dotSize);
             }
         }
@@ -5455,6 +7432,7 @@
         resize();
         buildBouquet();
         buildGalaxyBackground();
+        buildBackgroundCache();
         initPaletteDots();
         updateCountdown();
         window.setInterval(updateCountdown, 1000);
