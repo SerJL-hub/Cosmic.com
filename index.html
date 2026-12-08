@@ -2809,6 +2809,22 @@
             transition: transform 0.25s ease, background 0.25s ease;
         }
 
+        .reel-bigplay-label {
+            position: absolute;
+            top: calc(100% + 11px);
+            left: 50%;
+            transform: translateX(-50%);
+            white-space: nowrap;
+            font-family: var(--mono);
+            font-size: 7.5px;
+            font-weight: 500;
+            letter-spacing: 0.18em;
+            text-transform: uppercase;
+            color: rgba(255, 255, 255, 0.82);
+            text-shadow: 0 1px 5px rgba(0, 0, 0, 0.8);
+            pointer-events: none;
+        }
+
         .reel-bigplay:hover {
             transform: scale(1.06);
             background: rgba(240, 171, 252, 0.2);
@@ -4725,6 +4741,7 @@
                                     <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
                                         <polygon points="6 4 20 12 6 20 6 4"></polygon>
                                     </svg>
+                                    <span class="reel-bigplay-label">tap to play</span>
                                 </button>
                             </div>
 
@@ -6158,7 +6175,9 @@
         }
 
         try {
-            reelMusic.volume = 0;
+            /* Start audible right away. If the fade is throttled, the song
+               is still heard instead of staying at zero volume. */
+            reelMusic.volume = 0.32;
             var promise = reelMusic.play();
             if (promise && typeof promise.then === 'function') {
                 promise.then(function () {
@@ -6176,6 +6195,27 @@
             reelSetMusicUI();
             reelHint.textContent = 'Tap the music note to start Project Romeo.';
         }
+    }
+
+    /* Prime the video inside the Insert/Replay click so a browser that blocks
+       delayed autoplay already has this element cleared for playback. The reel
+       itself is muted, and its sound comes from the Project Romeo track. */
+    function reelPrimeVideo() {
+        if (!reelVideo) return;
+        try {
+            reelVideo.muted = true;
+            reelVideo.defaultMuted = true;
+            if (!reelVideo.paused) return;
+            var promise = reelVideo.play();
+            if (promise && typeof promise.then === 'function') {
+                promise.then(function () {
+                    if (reelState === 'inserting' || reelState === 'countdown') {
+                        reelVideo.pause();
+                        try { reelVideo.currentTime = 0; } catch (err) {}
+                    }
+                }).catch(function () {});
+            }
+        } catch (err) {}
     }
 
     function reelBeginCountdown() {
@@ -6206,6 +6246,7 @@
         if (reelState !== 'idle') return;
 
         reelPauseBgm();
+        reelPrimeVideo();
         reelStartMusic();
         reelSetState('inserting');
         reelHint.textContent = 'Loading the tape…';
@@ -6227,11 +6268,15 @@
             reelVideo.currentTime = 0;
         } catch (err) {}
 
-        var promise = reelVideo.play();
+        var promise = null;
+        try {
+            reelVideo.muted = true;
+            promise = reelVideo.play();
+        } catch (err) {}
         if (promise && typeof promise.catch === 'function') {
             promise.catch(function () {
                 reelSetState('paused');
-                reelHint.textContent = 'Tap play to start the tape.';
+                reelHint.textContent = 'Tap the play button to start the tape.';
             });
         }
 
